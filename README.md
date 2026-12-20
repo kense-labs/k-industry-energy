@@ -1,6 +1,6 @@
 # k-industry-energy
 
-K1857 · 能耗计量汇总 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1857 · 能耗计量汇总 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 工业电能/水气表读数增量累计汇总，支持电表满量程翻转 (rollover) 与坏质量帧过滤，拒绝负读数或无有效读数。
 
@@ -11,7 +11,7 @@ K1857 · 能耗计量汇总 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import industry_energy;`：
 
 ```sh
-k add kense-labs/k-industry-energy --version "^0.1.0"
+k add kense-labs/k-industry-energy --version "^0.1.1"
 k lock
 k audit
 ```
