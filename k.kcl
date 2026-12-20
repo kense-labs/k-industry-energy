@@ -1,6 +1,6 @@
 package {
     name = "industry_energy"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1857 K 能耗计量汇总 (行业与生态 / 工业数据)"
