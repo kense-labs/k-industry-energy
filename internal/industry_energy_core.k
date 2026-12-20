@@ -1,4 +1,4 @@
-namespace core;
+namespace industry_energy_core;
 
 import std;
 

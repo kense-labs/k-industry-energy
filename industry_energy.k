@@ -1,7 +1,7 @@
 namespace industry_energy;
 
 import std;
-import .internal.core;
+import .internal.industry_energy_core;
 
 struct EnergyTotal {
     ok:              bool = false,
@@ -27,7 +27,7 @@ fn sum_readings(readings: const i64[:], quals: const i64[:], n: i64, rollover: i
     for i in 0..n {
         if quals[i] != 0 { continue; }
         let cur = readings[i];
-        if !core::valid_meter_val(cur, rollover) {
+        if !industry_energy_core::valid_meter_val(cur, rollover) {
             return EnergyTotal { ok: false, rc: 1, .. };
         }
         if has_prev {
