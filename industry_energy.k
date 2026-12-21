@@ -10,13 +10,13 @@ struct EnergyTotal {
     valid_intervals: i64  = 0,
 }
 
-fn energy_diagnostic(rc: i64) -> const u8[:] {
+inline fn energy_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_meter_configuration_or_value"; }
     return "insufficient_valid_meter_readings";
 }
 
-fn sum_readings(readings: const i64[:], quals: const i64[:], n: i64, rollover: i64) -> EnergyTotal {
+inline fn sum_readings(readings: const i64[:], quals: const i64[:], n: i64, rollover: i64) -> EnergyTotal {
     if n < 2 || n > readings.len || n > quals.len || rollover <= 0 {
         return EnergyTotal { ok: false, rc: 1, .. };
     }
